@@ -1,2 +1,21 @@
-# Lanqiao-Cup-Solutions
-Python solutions and analysis for Lanqiao Cup,including problem ideas and complexity analysis
+# 蓝桥杯真题刷题记录
+
+蓝桥杯真题练习与解题思路整理，按练习日期顺序编号。每组包含题目截图、参考代码截图与思路分析。
+
+## 目录
+
+- [题目1：蛇形填数](01.md)
+- [T1：学习小组](02.md)
+- [T1：迎新配送](03.md)
+- [T1:答疑](04.md)
+- [T1：时间显示](05.md)
+- [T1：数位递增的数](06.md)
+- [T1：猜拳选座](07.md)
+- [T1：天干地支](08.md)
+- [T1：音节判断](09.md)
+
+## 说明
+
+- 语言：Python
+- 内容：题目 + 答案代码截图 + 思路分析
+- 作者：欧阳英姿
